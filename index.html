@@ -3,420 +3,325 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>James Nolan | Web, Content &amp; Design Portfolio</title>
+  <title>James Nolan — Selected Work</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --ink: #161614;
-      --muted: #5C5B56;
-      --border: #E7E4DC;
-      --accent: #1D4ED8;
-      --warm: #E86A33;
-      --sage: #2E6F5E;
+      --bg: #F5F3EE;
+      --ink: #141413;
+      --muted: #62605A;
+      --line: #DCD8CE;
+      --accent: #B83A1A;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       background: var(--bg);
       color: var(--ink);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
 
+    /* Top Bar */
     header {
+      border-bottom: 1px solid var(--line);
       position: sticky; top: 0; z-index: 20;
-      background: rgba(250, 249, 246, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
+      background: rgba(245, 243, 238, 0.94);
+      backdrop-filter: blur(8px);
     }
     .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px; gap: 16px;
+      height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
     }
-    .brand { font-weight: 800; font-size: 16px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
-    .nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
-    .nav-links a {
-      text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 600;
-      transition: color 0.15s;
-    }
-    .nav-links a:hover { color: var(--ink); }
+    .brand { font-weight: 600; font-size: 14px; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+    nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    nav a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    nav a:hover { color: var(--ink); }
 
-    .hero { padding: 64px 0 44px; border-bottom: 1px solid var(--border); }
-    .kicker {
-      display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--sage); background: #EAF3F0;
-      padding: 6px 12px; border-radius: 999px; margin-bottom: 18px;
+    /* Hero */
+    .hero { padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
+    .eyebrow {
+      font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 20px;
     }
     h1 {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: clamp(42px, 6vw, 68px); line-height: 1.04;
-      font-weight: 400; letter-spacing: -0.02em; max-width: 780px;
+      font-weight: 400; font-size: clamp(46px, 7vw, 82px);
+      line-height: 0.98; letter-spacing: -0.025em; max-width: 920px;
     }
-    .hero p {
-      margin-top: 18px; font-size: 17px; color: var(--muted); max-width: 640px;
+    h1 em { font-style: italic; color: var(--accent); }
+    .hero-grid {
+      margin-top: 36px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: end;
     }
+    .hero-copy { font-size: 16px; color: var(--muted); max-width: 540px; }
     .hero-meta {
-      margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+      display: flex; flex-direction: column; gap: 6px; font-size: 13px;
+      border-left: 1px solid var(--line); padding-left: 20px;
     }
-    .pill {
-      font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 10px;
-      background: var(--surface); border: 1px solid var(--border); color: var(--ink);
-      text-decoration: none;
-    }
-    .pill.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .hero-meta a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .hero-meta span { color: var(--muted); }
 
-    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
-    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
-    .sec-tag { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--warm); margin-bottom: 6px; }
-    h2 { font-size: 28px; font-weight: 800; letter-spacing: -0.03em; }
-    .sec-desc { color: var(--muted); font-size: 15px; max-width: 580px; margin-top: 6px; }
+    /* Section Shell */
+    section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .sec-top {
+      display: grid; grid-template-columns: 220px 1fr; gap: 32px; margin-bottom: 40px; align-items: baseline;
+    }
+    .sec-num { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .sec-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400; font-size: clamp(32px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em;
+    }
+    .sec-sub { color: var(--muted); font-size: 15px; margin-top: 10px; max-width: 560px; }
 
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    /* 01: Swiss Index Table for Live Sites */
+    .index-list { border-top: 1px solid var(--line); }
+    .index-row {
+      display: grid; grid-template-columns: 1.4fr 1.2fr 140px; gap: 20px;
+      padding: 20px 0; border-bottom: 1px solid var(--line);
+      align-items: center; text-decoration: none; color: inherit;
+      transition: padding-left 0.15s ease;
+    }
+    .index-row:hover { padding-left: 8px; }
+    .index-row:hover .row-link { color: var(--accent); }
+    .row-name { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+    .row-desc { font-size: 14px; color: var(--muted); }
+    .row-link { font-size: 13px; font-weight: 600; text-align: right; color: var(--ink); }
 
-    /* Web Project Cards */
-    .web-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      padding: 22px; display: flex; flex-direction: column; justify-content: space-between;
-      gap: 14px; transition: transform 0.15s, border-color 0.15s;
+    /* 02: Thumbnails Gallery (Real 16:9 Studio Images) */
+    .thumb-lead { margin-bottom: 28px; }
+    .media-frame {
+      display: block; width: 100%; overflow: hidden; background: #141413;
+      border: 1px solid var(--line);
     }
-    .web-card:hover { transform: translateY(-2px); border-color: #C9C4B8; }
-    .web-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
-    .web-card h3 { font-size: 18px; font-weight: 800; margin-top: 4px; }
-    .web-card p { font-size: 14px; color: var(--muted); margin-top: 6px; }
-    .web-link {
-      font-size: 13px; font-weight: 700; color: var(--ink); text-decoration: none;
-      display: inline-flex; align-items: center; gap: 6px;
+    .media-frame img {
+      display: block; width: 100%; height: auto;
+      transition: transform 0.35s ease;
     }
-    .web-link:hover { color: var(--accent); }
+    .media-frame:hover img { transform: scale(1.015); }
+    .thumb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .caption {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+      margin-top: 12px; font-size: 13px;
+    }
+    .caption strong { font-weight: 600; color: var(--ink); }
+    .caption span { color: var(--muted); }
 
-    /* Social Cards (3 Distinct Real-World Brand Styles — Zero AI Art) */
-    .ig-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
-      overflow: hidden; box-shadow: 0 4px 18px rgba(22,22,20,0.04);
-    }
-    .ig-square {
-      aspect-ratio: 1 / 1; padding: 26px; display: flex; flex-direction: column;
-      justify-content: space-between; position: relative; overflow: hidden;
-    }
-    .ig-trades { background: #0F172A; color: #F8FAFC; }
-    .ig-kids { background: #FFF5E4; color: #1E293B; }
-    .ig-sport { background: #14281D; color: #ECFDF5; }
-    .ig-badge {
-      align-self: flex-start; font-size: 11px; font-weight: 800; letter-spacing: 0.06em;
-      text-transform: uppercase; padding: 5px 11px; border-radius: 999px;
-    }
-    .ig-title { font-size: 25px; font-weight: 800; line-height: 1.15; margin-top: 10px; letter-spacing: -0.02em; }
-    .ig-title.playful { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 26px; }
-    .ig-sub { font-size: 13.5px; opacity: 0.84; margin-top: 8px; }
-    .ig-box {
-      border-radius: 12px; padding: 12px 14px; font-size: 13px;
-    }
-    .ig-foot {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 11.5px; font-weight: 700; opacity: 0.72; text-transform: uppercase; letter-spacing: 0.04em;
-    }
-    .card-caption { padding: 14px 18px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
-    .card-caption strong { color: var(--ink); display: block; margin-bottom: 2px; }
+    /* 03: Social Editorial Visuals (Real 1:1 Studio Images) */
+    .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 
-    /* YouTube Thumbnails (3 Distinct Niches) */
-    .yt-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      overflow: hidden; box-shadow: 0 4px 18px rgba(22,22,20,0.04);
+    /* 04: Copy & Ops */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .col-block h3 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 16px; }
+    .quote-text {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 24px; line-height: 1.35; color: var(--ink);
+      padding-left: 20px; border-left: 2px solid var(--accent);
     }
-    .yt-frame {
-      aspect-ratio: 16 / 9; padding: 20px 22px; display: flex; flex-direction: column;
-      justify-content: space-between; position: relative; overflow: hidden;
+    .col-note { margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+    .spec-list { list-style: none; border-top: 1px solid var(--line); }
+    .spec-list li {
+      padding: 14px 0; border-bottom: 1px solid var(--line);
+      font-size: 14.5px; color: var(--muted);
     }
-    .yt-1 { background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #fff; }
-    .yt-2 { background: linear-gradient(135deg, #18181B 0%, #27272A 100%); color: #fff; }
-    .yt-3 { background: linear-gradient(135deg, #27150B 0%, #451A03 100%); color: #fff; }
-    .yt-grid-bg {
-      position: absolute; inset: 0; opacity: 0.14;
-      background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
-      background-size: 22px 22px;
-    }
-    .yt-content { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; height: 100%; }
-    .yt-pill {
-      align-self: flex-start; font-size: 11px; font-weight: 800; text-transform: uppercase;
-      letter-spacing: 0.06em; padding: 4px 9px; border-radius: 6px;
-    }
-    .yt-big {
-      font-size: clamp(22px, 2.4vw, 28px); font-weight: 800; line-height: 1.08;
-      letter-spacing: -0.02em; text-transform: uppercase;
-    }
-    .yt-math-box {
-      display: inline-flex; align-items: center; gap: 10px;
-      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
-      padding: 7px 12px; border-radius: 10px; font-family: ui-monospace, monospace; font-size: 13.5px; font-weight: 700;
-      align-self: flex-start;
-    }
+    .spec-list strong { color: var(--ink); font-weight: 600; display: block; margin-bottom: 2px; }
 
-    .sample-box {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      padding: 24px;
+    footer {
+      padding: 40px 0 64px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted);
     }
-    .sample-box h3 { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
-    .sample-quote {
-      font-size: 15px; color: #2B2A27; background: #FAF9F6; padding: 16px 18px;
-      border-left: 3px solid var(--warm); border-radius: 8px;
-    }
+    footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
 
-    footer { padding: 36px 0 56px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 780px) {
+      .hero-grid, .sec-top, .thumb-grid, .social-grid, .two-col, .index-row {
+        grid-template-columns: 1fr;
+      }
+      .hero-meta { border-left: none; padding-left: 0; border-top: 1px solid var(--line); padding-top: 16px; }
+      .row-link { text-align: left; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#">James Nolan</a>
-      <nav class="nav-links">
-        <a href="#web">Live Web Builds</a>
-        <a href="#social">Social &amp; Brand Design</a>
-        <a href="#thumbnails">YouTube Thumbnails</a>
+      <nav>
+        <a href="#web">Web</a>
+        <a href="#thumbnails">Thumbnails</a>
+        <a href="#social">Social</a>
         <a href="#writing">Copy &amp; Ops</a>
+        <a href="mailto:jameswaldrepnolan@gmail.com">Contact</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <span class="kicker">Available Now · Remote · US-Based (Florida)</span>
-      <h1>Web builds, brand visuals, and clean copy that actually convert.</h1>
-      <p>
-        I build fast landing pages, original social media carousels, high-contrast YouTube thumbnails, and straight-shooting copy for small businesses and online brands. 40+ live sites shipped, zero fluff, quick turnaround.
-      </p>
-      <div class="hero-meta">
-        <a class="pill primary" href="mailto:jameswaldrepnolan@gmail.com">jameswaldrepnolan@gmail.com</a>
-        <span class="pill">40+ Live Sites Shipped</span>
-        <span class="pill">750 SAT Reading &amp; Writing</span>
-        <span class="pill">PayPal / Zelle / Invoice Ready</span>
+      <div class="eyebrow">Florida, US &middot; Available for Remote Contract Work</div>
+      <h1>Web builds, <em>high-CTR packaging</em>, and clean brand work.</h1>
+      <div class="hero-grid">
+        <p class="hero-copy">
+          I design fast local-business landing pages, studio-grade YouTube thumbnails, editorial Instagram visuals, and straightforward written copy. 40+ live sites shipped, quick turnaround, zero agency bloat.
+        </p>
+        <div class="hero-meta">
+          <a href="mailto:jameswaldrepnolan@gmail.com">jameswaldrepnolan@gmail.com</a>
+          <span>US-Based &middot; Flexible Turnaround (24h)</span>
+          <span>PayPal Invoice / Zelle / Direct</span>
+        </div>
       </div>
     </div>
 
-    <!-- 1. LIVE WEB BUILDS (STRONGEST REAL PROOF FIRST) -->
+    <!-- 01: LIVE WEB -->
     <section id="web">
-      <div class="sec-head">
+      <div class="sec-top">
+        <div class="sec-num">01 / Live Web</div>
         <div>
-          <div class="sec-tag">Web Development &amp; Automation</div>
-          <h2>Shipped Landing Pages &amp; Custom Tools (40+ Live)</h2>
-          <p class="sec-desc">
-            Real live sites hosted on GitHub Pages plus Python web scrapers and a custom sales CRM web app (DialFloor) built for local service businesses.
-          </p>
+          <h2 class="sec-title">40+ Shipped Landing Pages &amp; Tools</h2>
+          <p class="sec-sub">Production sites built for speed, local search, and Google Ads lead capture, alongside custom Python scrapers and a sales CRM app.</p>
         </div>
       </div>
 
-      <div class="grid-2">
-        <div class="web-card">
-          <div>
-            <div class="web-tag">Live Landing Page · Roofing</div>
-            <h3>Coastline Roofing (Bradenton)</h3>
-            <p>Mobile-first lead-capture landing page with fast quote flow, clear trust badges, and instant tap-to-call conversion layout.</p>
-          </div>
-          <a class="web-link" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/coastline-roofing-bradenton/" target="_blank" rel="noopener">View Live Site &rarr;</a>
-        </div>
-
-        <div class="web-card">
-          <div>
-            <div class="web-tag">Live Landing Page · HVAC</div>
-            <h3>Arctic Cool Solutions (Tampa)</h3>
-            <p>Clean service-business landing page built for local search and Google Ads traffic with zero bloat and instant mobile load time.</p>
-          </div>
-          <a class="web-link" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/arctic-cool-solutions-tampa/" target="_blank" rel="noopener">View Live Site &rarr;</a>
-        </div>
-
-        <div class="web-card">
-          <div>
-            <div class="web-tag">Live Landing Page · Plumbing</div>
-            <h3>Aqua Pro Plumbing (Miami)</h3>
-            <p>High-contrast emergency service site with clear service breakdown, review proof, and frictionless quote intake.</p>
-          </div>
-          <a class="web-link" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/aqua-pro-plumbing-miami/" target="_blank" rel="noopener">View Live Site &rarr;</a>
-        </div>
-
-        <div class="web-card">
-          <div>
-            <div class="web-tag">Full Showcase · 40+ Live Demos</div>
-            <h3>Local Business Preview Library &amp; Scrapers</h3>
-            <p>Full directory of 40+ custom-built service landing pages plus automated lead scrapers and a custom sales call-desk web app.</p>
-          </div>
-          <a class="web-link" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/" target="_blank" rel="noopener">Browse All 40+ Live Sites &rarr;</a>
-        </div>
+      <div class="index-list">
+        <a class="index-row" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/coastline-roofing-bradenton/" target="_blank" rel="noopener">
+          <div class="row-name">Coastline Roofing</div>
+          <div class="row-desc">Mobile-first roofing lead-capture site &middot; Bradenton, FL</div>
+          <div class="row-link">Open Live &rarr;</div>
+        </a>
+        <a class="index-row" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/arctic-cool-solutions-tampa/" target="_blank" rel="noopener">
+          <div class="row-name">Arctic Cool Solutions</div>
+          <div class="row-desc">HVAC service landing page built for paid search &middot; Tampa, FL</div>
+          <div class="row-link">Open Live &rarr;</div>
+        </a>
+        <a class="index-row" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/aqua-pro-plumbing-miami/" target="_blank" rel="noopener">
+          <div class="row-name">Aqua Pro Plumbing</div>
+          <div class="row-desc">Emergency plumbing conversion site &middot; Miami, FL</div>
+          <div class="row-link">Open Live &rarr;</div>
+        </a>
+        <a class="index-row" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/puddles-pressure-cleaning-bradenton/" target="_blank" rel="noopener">
+          <div class="row-name">Puddles Pressure Cleaning</div>
+          <div class="row-desc">Exterior cleaning &amp; instant quote page &middot; Bradenton, FL</div>
+          <div class="row-link">Open Live &rarr;</div>
+        </a>
+        <a class="index-row" href="https://jameswaldrepnolan-tech.github.io/local-site-previews/" target="_blank" rel="noopener">
+          <div class="row-name">Full Preview Directory (40+ Sites)</div>
+          <div class="row-desc">Complete archive of live local-business builds</div>
+          <div class="row-link">View All 40+ &rarr;</div>
+        </a>
       </div>
     </section>
 
-    <!-- 2. SOCIAL MEDIA & CAROUSELS (3 DIFFERENT BRAND STYLES) -->
-    <section id="social">
-      <div class="sec-head">
-        <div>
-          <div class="sec-tag">Social Media &amp; Graphic Design</div>
-          <h2>Original Carousels &amp; Static Posts (Zero AI Art)</h2>
-          <p class="sec-desc">
-            Clean, mobile-first graphics adapted to completely different brand voices: local services, family/kids education, and endurance sports. Built with original vector/Canva layouts and short-form CapCut Reels editing.
-          </p>
-        </div>
-      </div>
-
-      <div class="grid-3">
-        <article class="ig-card">
-          <div class="ig-square ig-trades">
-            <span class="ig-badge" style="background:#38BDF8;color:#0F172A;">LOCAL SERVICE · CAROUSEL</span>
-            <div>
-              <div class="ig-title">3 Quiet Signs Your AC Is About to Quit Before July</div>
-              <div class="ig-sub">Spot these early and skip the $900 emergency weekend call.</div>
-            </div>
-            <div class="ig-box" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);">
-              <strong style="color:#38BDF8;">#1 Short Cycling:</strong> Turning on and off every 5 minutes means the compressor is overheating.
-            </div>
-            <div class="ig-foot"><span>SWIPE FOR ALL 3 &rarr;</span><span>1 / 4</span></div>
-          </div>
-          <div class="card-caption">
-            <strong>Home Services / Local Business</strong>
-            Direct, high-contrast educational hook designed for saves and local lead inquiries.
-          </div>
-        </article>
-
-        <article class="ig-card">
-          <div class="ig-square ig-kids">
-            <span class="ig-badge" style="background:#fff;color:#1E293B;border:1.5px solid #E7D7BE;">KIDS &amp; EDUCATION · CAROUSEL</span>
-            <div>
-              <div class="ig-title playful">Why Toddlers Learn Patterns 3&times; Faster Through Stories</div>
-              <div class="ig-sub">Turn screen-free 5-minute games into real focus habits.</div>
-            </div>
-            <div class="ig-box" style="background:#fff;border:1.5px solid #F0DFC4;color:#273449;">
-              <strong style="color:#E86A33;">Parent Tip:</strong> Pair one silly character name with one simple move and let them lead the round.
-            </div>
-            <div class="ig-foot"><span>SAVE FOR TONIGHT &rarr;</span><span>1 / 3</span></div>
-          </div>
-          <div class="card-caption">
-            <strong>Family / Early-Learning D2C</strong>
-            Warm palette, approachable rounded type, and zero clutter for busy parents on Instagram.
-          </div>
-        </article>
-
-        <article class="ig-card">
-          <div class="ig-square ig-sport">
-            <span class="ig-badge" style="background:#34D399;color:#052E16;">ENDURANCE · STATIC POST</span>
-            <div>
-              <div class="ig-title">Sub-3 Hour Marathon Fueling: What Actually Worked</div>
-              <div class="ig-sub">2:56:40 finish notes: simple carbs, zero stomach crash.</div>
-            </div>
-            <div class="ig-box" style="background:rgba(255,255,255,0.08);border:1px solid rgba(52,211,153,0.3);">
-              <strong style="color:#34D399;">Every 30 Minutes:</strong> 1 gel + water at every aid station starting at Mile 4, not Mile 16.
-            </div>
-            <div class="ig-foot"><span>RACE BREAKDOWN</span><span>@RUNNER</span></div>
-          </div>
-          <div class="card-caption">
-            <strong>Fitness &amp; Sports Creator</strong>
-            Punchy stat-led layout built around my real 2:56:40 Space Coast Marathon finish.
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 3. YOUTUBE THUMBNAILS (3 DIFFERENT NICHES) -->
+    <!-- 02: YOUTUBE THUMBNAILS -->
     <section id="thumbnails">
-      <div class="sec-head">
+      <div class="sec-top">
+        <div class="sec-num">02 / Thumbnails</div>
         <div>
-          <div class="sec-tag">YouTube Packaging &amp; Thumbnails</div>
-          <h2>High-Contrast Thumbnails Built for Mobile CTR</h2>
-          <p class="sec-desc">
-            Engineered to read in under half a second on a phone screen: 3 words or fewer, strong color separation, and a curiosity gap that pairs with the video title.
-          </p>
+          <h2 class="sec-title">YouTube Packaging Built for Mobile CTR</h2>
+          <p class="sec-sub">Three words or fewer, real photographic depth, and one unmistakable focal point that pairs with the title rather than repeating it.</p>
         </div>
       </div>
 
-      <div class="grid-3">
-        <article class="yt-card">
-          <div class="yt-frame yt-1">
-            <div class="yt-grid-bg"></div>
-            <div class="yt-content">
-              <span class="yt-pill" style="background:#EF4444;color:#fff;">EXAM TRAP</span>
-              <div class="yt-big">90% MISS<br><span style="color:#FACC15;">THIS STEP</span></div>
-              <div class="yt-math-box">
-                <span style="color:#94A3B8;text-decoration:line-through;">&int; x&sup2; dx = 2x</span>
-                <span style="color:#4ADE80;">&rarr; &frac13;x&sup3; + C</span>
-              </div>
-            </div>
-          </div>
-          <div class="card-caption">
-            <strong>Education / Math Tutorial</strong>
-            Red-vs-green error correction draws the eye straight to the missed step.
-          </div>
-        </article>
+      <div class="thumb-lead">
+        <div class="media-frame">
+          <img src="assets/thumb-math.jpg" alt="A-Level Maths YouTube Thumbnail - One Tiny Trap" loading="eager" />
+        </div>
+        <div class="caption">
+          <strong>Education / A-Level &amp; IB Mathematics</strong>
+          <span>Visual curiosity gap &middot; 16:9 Packaging</span>
+        </div>
+      </div>
 
-        <article class="yt-card">
-          <div class="yt-frame yt-2">
-            <div class="yt-grid-bg"></div>
-            <div class="yt-content">
-              <span class="yt-pill" style="background:#38BDF8;color:#0F172A;">BUILD BREAKDOWN</span>
-              <div class="yt-big">40 SITES<br><span style="color:#38BDF8;">$0 HOSTING</span></div>
-              <div class="yt-math-box" style="background:rgba(56,189,248,0.16);border-color:#38BDF8;">
-                <span>$29/mo &rarr; $0/mo</span>
-                <span style="color:#4ADE80;">LIVE DEMO</span>
-              </div>
-            </div>
+      <div class="thumb-grid">
+        <div>
+          <div class="media-frame">
+            <img src="assets/thumb-tech.jpg" alt="Indie Web Builder YouTube Thumbnail - 40 Sites $0 Hosting" loading="lazy" />
           </div>
-          <div class="card-caption">
+          <div class="caption">
             <strong>Tech / Indie Builder</strong>
-            Clean before-and-after price anchor works across tech, SaaS, and business channels.
+            <span>Price-anchor contrast &middot; 16:9</span>
           </div>
-        </article>
-
-        <article class="yt-card">
-          <div class="yt-frame yt-3">
-            <div class="yt-grid-bg"></div>
-            <div class="yt-content">
-              <span class="yt-pill" style="background:#FACC15;color:#111;">STUDY SYSTEM</span>
-              <div class="yt-big">C TO A*<br><span style="color:#FDBA74;">IN 14 DAYS</span></div>
-              <div class="yt-math-box">
-                <span>48% &rarr; 91%</span>
-                <span style="color:#FACC15;">PAST PAPERS</span>
-              </div>
-            </div>
+        </div>
+        <div>
+          <div class="media-frame">
+            <img src="assets/thumb-marathon.jpg" alt="Endurance Documentary YouTube Thumbnail - 2:56:40 Sub-3 Marathon" loading="lazy" />
           </div>
-          <div class="card-caption">
-            <strong>Study / Productivity</strong>
-            Bold numeric jump stays readable even in YouTube's tiny mobile sidebar.
+          <div class="caption">
+            <strong>Sports Documentary (My 2:56:40 Marathon)</strong>
+            <span>Editorial film framing &middot; 16:9</span>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- 4. WRITING & OPERATIONS -->
-    <section id="writing">
-      <div class="sec-head">
+    <!-- 03: SOCIAL & BRAND VISUALS -->
+    <section id="social">
+      <div class="sec-top">
+        <div class="sec-num">03 / Social Design</div>
         <div>
-          <div class="sec-tag">Copywriting, Decks &amp; Data Ops</div>
-          <h2>Warm Human Copy &amp; Structured Deliverables</h2>
+          <h2 class="sec-title">Editorial Instagram &amp; Brand Creative</h2>
+          <p class="sec-sub">High-save carousel covers and brand visuals designed to stop the scroll without looking like generic templates.</p>
         </div>
       </div>
 
-      <div class="grid-2">
-        <div class="sample-box">
-          <h3>Small Business &amp; Hospitality Copy Sample</h3>
-          <div class="sample-quote">
-            "We start our mornings before the street wakes up, mixing naturally leavened sourdough by hand with flour from local mills we know by name. Nothing here is rushed or overly fussy: just crusty loaves, flaky seasonal pastry, and a warm counter where neighbours stop in for a loaf and end up chatting for ten minutes."
+      <div class="social-grid">
+        <div>
+          <div class="media-frame">
+            <img src="assets/ig-hvac.jpg" alt="Homeowner Guide Instagram Carousel Cover" loading="lazy" />
           </div>
-          <p style="font-size:13px;color:var(--muted);margin-top:12px;">
-            Real kitchen experience (35 hrs/wk at ABC Pizza House) + 750 SAT Reading &amp; Writing. Natural tone, zero corporate clichés.
+          <div class="caption">
+            <strong>Local Home Services (Carousel Cover)</strong>
+            <span>1:1 &middot; Swiss editorial typography</span>
+          </div>
+        </div>
+        <div>
+          <div class="media-frame">
+            <img src="assets/ig-bakery.jpg" alt="Artisan Sourdough Bakery Instagram Post" loading="lazy" />
+          </div>
+          <div class="caption">
+            <strong>Artisan Bakery &amp; Hospitality</strong>
+            <span>1:1 &middot; Kinfolk editorial style</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: COPY & OPS -->
+    <section id="writing">
+      <div class="sec-top">
+        <div class="sec-num">04 / Copy &amp; Ops</div>
+        <div>
+          <h2 class="sec-title">Human Copy, Decks &amp; Data Work</h2>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="col-block">
+          <h3>Hospitality Copy Sample</h3>
+          <p class="quote-text">
+            "We start our mornings before the street wakes up, mixing naturally leavened sourdough by hand with flour from local mills we know by name. Nothing here is rushed or overly fussy: just crusty loaves, flaky seasonal pastry, and a warm counter where neighbours stop in for a loaf and end up chatting for ten minutes."
+          </p>
+          <p class="col-note">
+            750 SAT Reading &amp; Writing &middot; Real restaurant kitchen experience (ABC Pizza House, 35 hrs/wk). Comfortable with US and Canadian spelling.
           </p>
         </div>
 
-        <div class="sample-box">
-          <h3>PowerPoint Decks, Research &amp; Spreadsheets</h3>
-          <p style="font-size:14px;color:var(--muted);margin-bottom:12px;">
-            Fast, detail-oriented execution on structured remote work:
-          </p>
-          <ul style="padding-left:18px;font-size:14px;color:var(--ink);display:grid;gap:8px;">
-            <li><strong>Lesson &amp; Presentation Decks:</strong> Clean, template-matched PowerPoint builds (40+ slides) with sharp formatting and aligned visuals.</li>
-            <li><strong>Web Research &amp; Spreadsheets:</strong> Structured data collection, verification, deduplication, and clean Excel/Google Sheets organization.</li>
-            <li><strong>E-Commerce Ops:</strong> Hands-on experience researching sold comps, writing clear product listings, and tracking inventory.</li>
+        <div class="col-block">
+          <h3>Structured Remote Execution</h3>
+          <ul class="spec-list">
+            <li>
+              <strong>Presentation &amp; Lesson Decks</strong>
+              Clean, template-matched PowerPoint decks (40+ slides) built rapidly from source books or notes.
+            </li>
+            <li>
+              <strong>Web Research &amp; Spreadsheets</strong>
+              Data collection, verification, deduplication, and clean Google Sheets / Excel organization.
+            </li>
+            <li>
+              <strong>E-Commerce Operations</strong>
+              Sold-comp research, clear product listings, and inventory organization.
+            </li>
           </ul>
         </div>
       </div>
@@ -424,8 +329,8 @@
   </main>
 
   <footer class="wrap">
-    <div><strong>James Nolan</strong> · Plant City, FL · United States</div>
-    <div>Contact: <a href="mailto:jameswaldrepnolan@gmail.com" style="color:var(--ink);font-weight:600;">jameswaldrepnolan@gmail.com</a></div>
+    <div>James Nolan &middot; Plant City, Florida</div>
+    <a href="mailto:jameswaldrepnolan@gmail.com">jameswaldrepnolan@gmail.com</a>
   </footer>
 </body>
 </html>
