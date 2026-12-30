@@ -58,6 +58,13 @@
       margin-top: 36px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: end;
     }
     .hero-copy { font-size: 16px; color: var(--muted); max-width: 540px; }
+    .hero-actions { margin-top: 22px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .hero-cta {
+      display: inline-block; padding: 13px 22px; background: var(--accent); color: #FFFFFF;
+      font-size: 14px; font-weight: 600; text-decoration: none; border-radius: 3px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .hero-cta:hover { background: #9B2F13; transform: translateY(-1px); }
     .hero-meta {
       display: flex; flex-direction: column; gap: 6px; font-size: 13px;
       border-left: 1px solid var(--line); padding-left: 20px;
@@ -179,9 +186,14 @@
       <div class="eyebrow">Florida, US &middot; Available for Remote Contract Work</div>
       <h1>Web builds, <em>high-CTR packaging</em>, and clean brand work.</h1>
       <div class="hero-grid">
-        <p class="hero-copy">
-          I design fast local-business landing pages, studio-grade YouTube thumbnails, editorial Instagram visuals, and straightforward written copy. 40+ live sites shipped, quick turnaround, zero agency bloat.
-        </p>
+        <div>
+          <p class="hero-copy">
+            I design fast local-business landing pages, studio-grade YouTube thumbnails, editorial Instagram visuals, and straightforward written copy. 40+ Live Demos &amp; Builds, quick turnaround, zero agency bloat.
+          </p>
+          <div class="hero-actions">
+            <a class="hero-cta" href="mailto:jameswaldrepnolan@gmail.com?subject=Free%2024-Hour%20Site%20Preview%20Request">Request a Free 24-Hour Site Preview</a>
+          </div>
+        </div>
         <div class="hero-meta">
           <a href="mailto:jameswaldrepnolan@gmail.com">jameswaldrepnolan@gmail.com</a>
           <span>US-Based &middot; Flexible Turnaround (24h)</span>
@@ -229,7 +241,7 @@
       <div class="sec-top">
         <div class="sec-num">01 / Live Web</div>
         <div>
-          <h2 class="sec-title">40+ Shipped Landing Pages &amp; Tools</h2>
+          <h2 class="sec-title">40+ Live Demos &amp; Builds</h2>
           <p class="sec-sub">Production sites built for speed, local search, and Google Ads lead capture, alongside custom Python scrapers and a sales CRM app.</p>
         </div>
       </div>
